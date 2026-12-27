@@ -1,0 +1,6 @@
+{
+  "name": "Urban Gola",
+  "description": "Local shopping and fast home delivery store for Gola Bazar, India with product catalog, distance-based delivery fees, order tracking, and store admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
